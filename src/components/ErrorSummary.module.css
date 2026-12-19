@@ -1,0 +1,20 @@
+.summary {
+  padding: var(--space-4) var(--space-6);
+  border: 2px solid var(--navy);
+  border-radius: var(--radius);
+  background: #fff7e6;
+}
+
+.summary h2 {
+  font-size: 1.125rem;
+  margin-bottom: var(--space-2);
+}
+
+.summary ul {
+  list-style: disc;
+  padding-left: var(--space-6);
+}
+
+.summary a {
+  font-weight: 500;
+}

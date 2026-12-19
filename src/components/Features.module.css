@@ -1,0 +1,40 @@
+.strip {
+  background: var(--navy);
+  color: var(--cream);
+  padding-block: var(--space-12);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  margin-bottom: var(--space-3);
+}
+
+.item h3 {
+  font-size: 1.125rem;
+  margin-bottom: var(--space-2);
+}
+
+.item p {
+  opacity: 0.8;
+  font-size: 0.9375rem;
+  max-width: 32ch;
+}

@@ -1,0 +1,51 @@
+.field {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.field label {
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--navy-soft);
+}
+
+.input {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--navy-soft);
+  border-radius: var(--radius-sm);
+  background: var(--cream);
+  color: var(--navy);
+  font: inherit;
+}
+
+textarea.input {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.invalid {
+  border-color: var(--navy);
+  border-width: 2px;
+  background: #fff7e6;
+}
+
+.hint {
+  font-size: 0.8125rem;
+  color: var(--navy-soft);
+}
+
+/* Errors use an icon-like prefix and bold text, so they do not rely on color alone */
+.error {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.error::before {
+  content: '! ';
+}
